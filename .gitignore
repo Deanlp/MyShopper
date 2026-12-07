@@ -1,0 +1,3 @@
+# Design kit copied in during the build; only the files the page uses get committed later
+site/assets/*
+!site/assets/img/
