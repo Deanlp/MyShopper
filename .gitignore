@@ -1,4 +1,28 @@
-# Design kit copied in during the build; only the files the page uses get committed later
+# Design kit copied in during the build; only the files the page uses are committed
 site/assets/*
 !site/assets/img/
+!site/assets/brand/
+!site/assets/system.css
+!site/assets/system.js
+!site/assets/ui/
+site/assets/ui/*
+!site/assets/ui/cards.css
+!site/assets/ui/ui.js
+!site/assets/motion/
+site/assets/motion/*
+!site/assets/motion/motion.css
+!site/assets/motion/motion.js
+!site/assets/layout/
+site/assets/layout/*
+!site/assets/layout/layout.css
+!site/assets/layout/layout.js
+!site/assets/moments/
+site/assets/moments/*
+!site/assets/moments/moments.js
+!site/assets/moments/lib.js
+!site/assets/moments/photo-chapters/
+site/assets/moments/photo-chapters/*
+!site/assets/moments/photo-chapters/moment.css
+!site/assets/moments/photo-chapters/moment.js
 site/.taste-skill/
+site/shots/
